@@ -22,6 +22,6 @@
     "purescript": "0.14.4",
     "selenium-webdriver": "^4.49.0",
     "spago": "0.20.9",
-    "terser": "5.51.2"
+    "terser": "5.51.3"
   }
 }
